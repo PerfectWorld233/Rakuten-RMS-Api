@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rms-web-api"
-version = "0.4.0"
+version = "0.0.1"
 description = "Pure Python client for Rakuten RMS WEB API (all API categories, JSON + XML)"
 readme = "README.md"
 requires-python = ">=3.9"

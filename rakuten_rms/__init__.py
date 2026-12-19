@@ -27,7 +27,7 @@ from .ratelimit import RateLimiter, get_rate_limiter, reset_registry
 from .service_provider import ServiceProvider
 from .transport import JsonTransport, XmlTransport
 
-__version__ = "0.4.0"
+__version__ = "0.0.1"
 
 __all__ = [
     "ServiceProvider",

@@ -120,9 +120,9 @@ except (RakutenRMSApiException, ValidationError) as e:
 
 ShopAPI 另有 `ShopApiException`（`resultCode != N000` 时抛出，含 `last_result`）。
 
-### HTTP 200 体内的业务错误（v0.4 新增）
+### HTTP 200 体内的业务错误
 
-RMS 有些错误不体现在 HTTP 状态码，而是包在 **200 响应体**里（见接口文档 6.1 节）：C# 原库对 2xx 直接反序列化、不抛异常，由调用方自己检查。这类错误极易被当成"没有数据"。v0.4 起由传输层统一检查，所有 JSON client 自动覆盖：
+RMS 有些错误不体现在 HTTP 状态码，而是包在 **200 响应体**里（见接口文档 6.1 节）：C# 原库对 2xx 直接反序列化、不抛异常，由调用方自己检查。这类错误极易被当成"没有数据"。本客户端由传输层统一检查，所有 JSON client 自动覆盖：
 
 | 错误结构 | 家族 | 触发条件 |
 |---|---|---|
@@ -144,7 +144,7 @@ errs = find_business_errors(data)   # 手动检查
 
 > XML 系 API（Cabinet/Coupon/Product/Shop 等）的 `systemStatus=NG` / `resultCode!=N000` 检查在各自 client 中完成，不受此开关影响。
 
-### get_order 自动分批（v0.4 新增）
+### get_order 自动分批
 
 文档 5.2 规定单次最多 100 个订单号。`get_order()` 现在自动按 100 切块请求并合并结果，超长列表不再需要手动分批：
 
