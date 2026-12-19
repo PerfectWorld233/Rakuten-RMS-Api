@@ -1,0 +1,56 @@
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 构建与发布产物
+build/
+dist/
+*.egg-info/
+.eggs/
+.egg/
+pip-wheel-metadata/
+wheelhouse/
+
+# 虚拟环境与本地配置
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+!.env.example
+
+# 测试与工具缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.hypothesis/
+
+# PyPI 凭据
+.pypirc
+.pypirc.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# WorkBuddy 本地工作记录（不公开）
+.workbuddy/
